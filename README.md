@@ -2,6 +2,18 @@
 IMPS is an open source tool for managing items in storage. My daughter and I wrote it as a fun exercise in coding together.  We wrote IMPS for our own personal use, but are sharing it here for others to use. You can use IMPS to keep an inventory of your stored items, organizing them into boxes, categories, and locations. Once items are in the database, IMPS will help you find and manage them.
 ### The Demo
 There is a working demo of IMPS, set up with sample data, at demo.getimps.com.
+
+## Screenshots
+
+Browse the sample inventory as a grid of item photos.
+
+![IMPS inventory displayed as a grid of item photos](docs/screenshots/shot-grid.webp)
+
+View an item's details on a phone or print a QR label for a storage box.
+
+<img src="docs/screenshots/shot-phone-item.webp" alt="Item details on a phone" width="240">
+<img src="docs/screenshots/label.webp" alt="Printable box label with a QR code and box number" width="360">
+
 ## Concepts
 To understand how IMPS works, you have to understand the underlying concepts.
 ### Items and Boxes

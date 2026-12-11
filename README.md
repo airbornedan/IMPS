@@ -88,7 +88,7 @@ If you are installing IMPS on your own Linux server, the steps are:
     source .venv/bin/activate
     ```
 
-11. If you do not have IMPS on your server, download it
+11. If you do not have IMPS on your server, download the latest release (`imps_<version>.zip` for a specific one; see [CHANGELOG.md](CHANGELOG.md))
 
     ```
     wget --no-check-certificate https://www.getimps.com/downloads/imps.zip
@@ -151,8 +151,8 @@ MIT. See [LICENSE](LICENSE).
 - Minor: new features that preserve existing installation and inventory behavior.
 - Major: incompatible installation, configuration, or data-format changes requiring a breaking upgrade or data conversion.
 
-Compatible, documented database migrations can accompany a minor release. See
-[CHANGELOG.md](CHANGELOG.md) for release dates and changes. Never change the
+Compatible, documented database migrations can accompany a minor release. The footer shows the
+running version. See [CHANGELOG.md](CHANGELOG.md) for release dates and changes. Never change the
 contents of an already published numbered release; increment the version.
 
 To prepare a release, update `VERSION` and `CHANGELOG.md`, then commit the

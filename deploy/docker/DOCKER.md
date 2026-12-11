@@ -22,11 +22,13 @@ IMPS_PORT=80
 MARIADB_ROOT_PASSWORD=change-me-root
 IMPS_DB_PASSWORD=change-me-imps
 IMPS_LABEL=
+IMPS_VERSION=
 ```
 
 * `IMPS_IP`: the LAN address (or hostname) other devices use to reach the Docker host. It's printed into every box's QR code, so not `127.0.0.1` or a container address. Give the host a fixed IP. If `IMPS_PORT` isn't 80, include the port: `192.168.1.50:8080`.
 * `MARIADB_ROOT_PASSWORD`, `IMPS_DB_PASSWORD`: pick your own strong values. Only the two containers use them.
 * `IMPS_LABEL`: optional; shown next to "IMPS" in the header.
+* `IMPS_VERSION`: optional; a release such as `1.0.0` to stay on it. Blank runs `latest`.
 
 ## 3. Run the Docker command
 
@@ -62,12 +64,18 @@ docker compose cp imps_config.toml imps:/data/imps_config.toml
 docker compose restart imps
 ```
 
+## Versions
+
+Image tags: `latest` (newest build), and each release as `1.0.0`, `1.0` and `1`. The footer shows the running version; [CHANGELOG.md](../../CHANGELOG.md) lists the changes.
+
 ## Updating
 
 ```bash
 docker compose pull
 docker compose up -d
 ```
+
+If `IMPS_VERSION` is set, change it to the new release first. Read the changelog before a new major version.
 
 ## Stopping
 

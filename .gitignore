@@ -81,3 +81,6 @@ TODO.md
 # Design source files -- not part of the app, not deploy tooling
 # either, just source material (icon vector sheets, etc.)
 design/
+
+# Deploy marker (commit hash written on the server)
+git_HEAD

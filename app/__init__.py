@@ -19,6 +19,7 @@ from app.extensions import (
     logger,
 )
 from app import extensions
+from app.version import __version__
 
 ########################################################################
 ### "LAST LIST VIEW" TRACKING
@@ -186,7 +187,7 @@ def create_app():
     ####################################################################
     @app.context_processor
     def inject_instance_label():
-        return {"instance_label": INSTANCE_LABEL, "login_note": LOGIN_NOTE}
+        return {"instance_label": INSTANCE_LABEL, "login_note": LOGIN_NOTE, "imps_version": __version__}
 
     ####################################################################
     ### "LAST LIST VIEW" TRACKING (see LIST_VIEW_ENDPOINTS above)

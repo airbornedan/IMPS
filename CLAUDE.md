@@ -16,3 +16,13 @@ SQL query construction and render_template()/return kwargs are kept
 expanded (spelled-out clauses, individual named kwargs) rather than
 collapsed into dicts or other denser forms. Don't simplify these into
 more "pythonic" shapes.
+
+## Publishing
+
+Before publishing IMPS, update root `VERSION` (major.minor.patch) and
+`CHANGELOG.md` with the release date and changes. Never reuse a published
+version for changed contents. Build with `python3 tools/build_release.py`
+from the reviewed commit, audit for secrets/runtime data, and use identical
+ZIP bytes for `imps_<version>.zip` and the website's `downloads/imps.zip`.
+Tag the released commit `v<version>`. Keep the app, ZIP and Docker release
+version consistent. Publishing still requires Dan's authorization.

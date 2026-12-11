@@ -141,3 +141,24 @@ If IMPS is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/a
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Releases
+
+`VERSION` is the single source for the app and release ZIP version. IMPS uses
+[major.minor.patch](https://semver.org/):
+
+- Patch: compatible bug fixes and documentation corrections.
+- Minor: new features that preserve existing installation and inventory behavior.
+- Major: incompatible installation, configuration, or data-format changes requiring a breaking upgrade or data conversion.
+
+Compatible, documented database migrations can accompany a minor release. See
+[CHANGELOG.md](CHANGELOG.md) for release dates and changes. Never change the
+contents of an already published numbered release; increment the version.
+
+To prepare a release, update `VERSION` and `CHANGELOG.md`, then commit the
+reviewed source. Run `python3 tools/build_release.py` to build
+`imps_<version>.zip` from `HEAD`; `--ref` selects another reviewed Git snapshot.
+The builder refuses to overwrite a ZIP or include private/runtime files.
+Publish the numbered ZIP and use the same bytes for the website's stable
+`downloads/imps.zip` link. Tag the published commit `v<version>`; the existing
+Docker workflow uses that tag for the numbered image.

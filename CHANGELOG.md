@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 — 13 December 2026
+
+- Category and location fields on the add and edit pages have an arrow that lists existing names; typing filters the list, and a new name is still accepted.
+- The home-page menu scales with the window.
+
 ## 1.0.0 — 11 December 2026
 
 - First numbered release of IMPS.

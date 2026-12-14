@@ -38,7 +38,7 @@
                         </div>
                         <div>
 				<input type="hidden" name="passed_in_cat" value="{{item_cat}}">
-	                                <input list="item_cat" name="item_cat" placeholder="{{item_cat}}" autocomplete="off"/></label>
+	                                <input list="item_cat" name="item_cat" placeholder="{{item_cat}}" autocomplete="off" data-combo="category"/>
         	                                <datalist id="item_cat">
                 	                        {% for cat_num , cat_name in categories%}
                         	                <option value="{{cat_name}}">{{cat_name}}</option>

@@ -88,7 +88,7 @@ function activateNextAvailableMode(){
                                <b>Location</b>
                         </div>
                         <div>
-                                 <input list="box_loc" name="box_loc" placeholder="Unspecified" maxlength="255" autocomplete="off"/></label>
+                                 <input list="box_loc" name="box_loc" placeholder="Unspecified" maxlength="255" autocomplete="off" data-combo="location"/>
                                         <datalist id="box_loc" name="box_loc_selector">
                                         {% for loc_name , loc_num in locations%}
                                         <option value="{{loc_name}}">{{loc_name}}</option>

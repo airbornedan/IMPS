@@ -24,7 +24,7 @@
 	</div>
 	<div >Category</div>
 	<div >
-		<input list="item_cat" name="item_cat" placeholder="Uncategorized" autocomplete="off">
+		<input list="item_cat" name="item_cat" placeholder="Uncategorized" autocomplete="off" data-combo="category">
 			<datalist id="item_cat">
 		        {% for cat_num , cat_name in categories%}
 			        <option value="{{cat_name}}">{{cat_name}}</option>
